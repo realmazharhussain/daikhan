@@ -1,3 +1,11 @@
+0.1-alpha8
+==========
+* Fix: error dialog loop (non-stop error dialogs)
+* Own dbus name org.mpris.MediaPlayer2.$(APP_ID) instead of
+  org.mpris.MediaPlayer2.daikhan
+* Flatpak: Remove permission --own-name=org.mpris.MediaPlayer2.daikhan
+* Flatpak: Upgrade to GNOME 51 Sdk
+
 0.1-alpha7
 ==========
 * Add clapper video sink as default (has more accurate colors)
