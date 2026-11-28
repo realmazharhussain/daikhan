@@ -1,5 +1,5 @@
 project('daikhan', 'vala',
-        version: '0.1-alpha7')
+        version: '0.1-alpha8')
 
 profile = get_option('profile')
 
